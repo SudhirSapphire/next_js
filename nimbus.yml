@@ -1,0 +1,21 @@
+version: 1
+
+# Required runtimes (optional)
+runtime:
+  node: 20
+
+# Commands to run during the installation phase
+install:
+  - npm install
+
+# Commands to run during the build phase
+build:
+  - npm run build
+
+# Environment variables
+env:
+  NODE_ENV: production
+
+# Nginx configuration (usually for static files or proxying)
+nginx:
+  root: .next
